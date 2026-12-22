@@ -1,0 +1,11 @@
+{
+  "test_rows": 40,
+  "accuracy": 0.525,
+  "precision_churn": 0.13333333333333333,
+  "recall_churn": 0.25,
+  "f1_churn": 0.17391304347826086,
+  "tn": 19,
+  "fp": 13,
+  "fn": 6,
+  "tp": 2
+}

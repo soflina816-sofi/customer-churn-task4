@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Input is accepted,Accepted: input passed documented checks,PASS,evidence/validation-results.csv; 160 rows and 6 required fields checked
+T02,Missing or empty input,Empty input is rejected with a clear message,Input is empty,PASS,evidence/validation-results.csv
+T03,Constraint violation,Tenure above 60 is rejected,tenure_months must be between 0 and 60 for this practice case,PASS,evidence/validation-results.csv
